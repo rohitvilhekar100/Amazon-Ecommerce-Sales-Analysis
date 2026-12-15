@@ -154,10 +154,6 @@ Amazon-Ecommerce-Sales-Analysis/
 ├── Amazon_Sales_Project.docx
 ├── Amazon_Sales_Project.pptx
 ├── README.md
-└── Dashboard-Screenshots/
-    ├── main-dashboard.png
-    ├── product-analysis.png
-    └── individual-product.png
 ```
 
 ## 🏁 Conclusion
